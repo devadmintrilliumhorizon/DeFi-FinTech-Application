@@ -1,0 +1,15 @@
+# DeFi fintech application
+
+> A single draft file sketching a DeFi B2B payments app: a Solidity contract, an Express API and a React front end.
+
+One draft JavaScript file that sketches a Solidity payments contract, a Node and Express API with PostgreSQL, and a React and Web3 front end. It is not split into runnable projects yet and has no tests.
+
+## Docs
+
+- [README.md](README.md)
+- [DeFi Fintech Application DRAFT.js](DeFi%20Fintech%20Application%20DRAFT.js)
+- [AGENTS.md](AGENTS.md): how AI agents work in this repository, and the rule that every app ships with an MCP server
+
+## MCP server
+
+None yet. It arrives with the first runnable app code, as AGENTS.md says.
